@@ -1,0 +1,38 @@
+﻿# 30 Days of Python OOPs 🚀
+
+Welcome to my 30 Days of Python Object-Oriented Programming (OOP) challenge!
+
+This repository documents my journey of practicing Python OOP concepts through 30 daily coding problems.
+
+## Objective
+
+To strengthen my understanding of Object-Oriented Programming using Python through practical coding exercises.
+
+## Technologies Used
+
+- Python 3
+- Object-Oriented Programming
+
+## Daily Challenges
+
+| Day | Problem | Concepts | Status |
+|---|---|---|---|
+| 01 | Create a Student Class | Class, Object, Constructor | Completed |
+| 02-30 | Upcoming Challenges | Various OOP Concepts | Upcoming |
+
+## Learning Goals
+
+- Classes and Objects
+- Constructors
+- Encapsulation
+- Inheritance
+- Polymorphism
+- Abstraction
+- Method Overriding
+- Method Overloading
+- Instance, Class and Static Methods
+- Advanced OOP Concepts
+
+---
+
+**30 Days. 30 Problems. One Goal: Master Python OOPs.**
