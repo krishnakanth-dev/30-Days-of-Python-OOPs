@@ -17,9 +17,9 @@ To strengthen my understanding of Object-Oriented Programming using Python throu
 
 | Day | Problem | Concepts | Status |
 |---|---|---|---|
-| 01 | Create a Student Class | Class, Object, Constructor | Completed |
-| 02-30 | Upcoming Challenges | Various OOP Concepts | Upcoming |
-
+| Day 01 | Create a Student Class | Class, Object, Constructor | ✅ Published |
+| Day 02 | Employee Management | Instance Variables, Methods | ✅ Published |
+| Day 03–30 | Upcoming Challenges | Various OOP Concepts | ⏳ Upcoming |
 ## Learning Goals
 
 - Classes and Objects
