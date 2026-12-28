@@ -15,13 +15,12 @@ To strengthen my understanding of Object-Oriented Programming using Python throu
 
 ## Daily Challenges
 
-| Day | Problem | Concepts | Status |
-|---|---|---|---|
 | Day 01 | Create a Student Class | Class, Object, Constructor | ✅ Published |
 | Day 02 | Employee Management | Instance Variables, Methods | ✅ Published |
 | Day 03 | Bank Account | Methods, State Modification, Validation | ✅ Published |
 | Day 04 | Rectangle Calculator | Object Methods, Area, Perimeter | ✅ Published |
-| Day 05–30 | Upcoming Challenges | Various OOP Concepts | ⏳ Upcoming |
+| Day 05 | Car Information System | Constructor, Instance Variables, User Input | ⏳ Ready |
+| Day 06–30 | Upcoming Challenges | Various OOP Concepts | ⏳ Upcoming |
 
 - Classes and Objects
 - Constructors
