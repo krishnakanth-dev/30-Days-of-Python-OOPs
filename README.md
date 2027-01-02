@@ -23,7 +23,8 @@ To strengthen my understanding of Object-Oriented Programming using Python throu
 | Day 06 | Library Book | Object Creation, Constructor, Exception Handling | ✅ Published |
 | Day 07 | Student Management System | Mini Project, Classes, Objects, Dictionaries, Methods | ✅ Published |
 | Day 08 | Private Variables | Encapsulation, Private Variables, Getter and Setter Methods | ✅ Published |
-| Day 08–30 | Upcoming Challenges | Various OOP Concepts | ⏳ Upcoming |
+| Day 09 | ATM Machine | Encapsulation, Data Hiding, Private Variables, Deposit and Withdrawal Methods | ✅ Publishedy |
+| Day 10–30 | Upcoming Challenges | Various OOP Concepts | ⏳ Upcoming |
 
 - Classes and Objects
 - Constructors
